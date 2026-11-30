@@ -1,0 +1,9 @@
+EDUCSEX VERSIÓN INTEGRADA
+
+Este proyecto ya no utiliza Gemini. CecyAyudando responde con una base educativa local incluida en app.js.
+Para iniciar: abre una terminal en esta carpeta y ejecuta `python server.py`; después visita http://127.0.0.1:5000.
+
+Para configurar autenticación, roles y resultados del cuestionario, sigue CONFIGURAR_SUPABASE.md y ejecuta supabase/schema.sql.
+No coloques claves secretas en JavaScript. Usa únicamente la clave pública anon/publishable de Supabase en supabase-config.js.
+
+La mascota original y los estilos del proyecto se conservaron. El chat no guarda ni transmite las conversaciones.
